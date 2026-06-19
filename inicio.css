@@ -1,0 +1,17 @@
+*{
+ margin:0;
+ padding:0;
+ Text-decoration:none;
+box-sizing:border-box;
+ background: lightblue ;
+}
+
+ 
+img {
+  width: 250px;          
+  height: auto;           
+  border-radius: 30px;    
+  border: 5px solid black;
+  display: block;
+  margin: 30px auto;
+}

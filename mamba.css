@@ -1,0 +1,25 @@
+*{
+ margin:0;
+ padding:0;
+ Text-decoration:none;
+box-sizing:border-box;
+ background: orange ;
+}
+ul {
+    list-style-type: disc !important; 
+    padding-left: 20px;               
+}
+
+li {
+    display: list-item !impor
+    margin-bottom: 20px;            
+}
+
+img {
+  width: 250px;          
+  height: auto;           
+  border-radius: 30px;    
+  border: 5px solid black;
+  display: block;
+  margin: 30px auto;
+}
